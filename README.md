@@ -54,8 +54,8 @@ See the Getting Started Guide for full steps to configure and use ESP-IDF to bui
 
 ```
 I (4635) example_common: Connected to example_netif_sta
-I (4645) example_common: - IPv4 address: 192.168.33.206,
-I (4645) example_common: - IPv6 address: fe80:0000:0000:0000:7e9e:bdff:fecf:00c0, type: ESP_IP6_ADDR_IS_LINK_LOCAL
+I (4645) example_common: - IPv4 address: 192.xxx.xx.xxx,
+I (4645) example_common: - IPv6 address: fe80:0000:0000:0000:7e9e:bdff:xxxx:xxxx, type: ESP_IP6_ADDR_IS_LINK_LOCAL
 I (4655) Monotonic: Monotonic: 400 bytes allocated, 400 total bytes in use
 I (4665) Monotonic: Monotonic: 1000 bytes allocated, 1400 total bytes in use
 I (4675) Monotonic: Monotonic: 128 bytes allocated, 1528 total bytes in use
